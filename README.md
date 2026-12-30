@@ -285,6 +285,7 @@ A collection of resources for working with sequential and time series data
 
 - [ESRNN-GPU](https://github.com/damitkwr/ESRNN-GPU) PyTorch GPU implementation of the ES-RNN model for time series forecasting.
 - [LSTM-Neural-Network-for-Time-Series-Prediction](https://github.com/jaungiers/LSTM-Neural-Network-for-Time-Series-Prediction) LSTM built using Keras Python package to predict time series steps and sequences.
+- [ohlcv-transformer](https://github.com/Ultron09/ohlcv-transformer) PyTorch 1.189B-parameter Multi-Scale Convolutional Transformer (Conformer + RevIN) and constant-memory 90GB Parquet streaming pipeline for multi-horizon time-series forecasting.
 - [ROCKET](https://github.com/angus924/rocket) Exceptionally fast and accurate time series classification using random convolutional kernels.
 - [TensorFlow-Time-Series-Examples](https://github.com/hzy46/TensorFlow-Time-Series-Examples) Time Series Prediction with `tf.contrib.timeseries`
 - [TimeSeries](https://github.com/zhykoties/TimeSeries) Implementation of deep learning models for time series in PyTorch.
